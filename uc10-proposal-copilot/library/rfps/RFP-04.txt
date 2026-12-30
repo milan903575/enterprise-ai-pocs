@@ -1,0 +1,7 @@
+RFP-04 Hosted bank systems
+Customer: Cedar Bank (fictional)
+
+Requirements:
+R01. Take nightly backups and run a quarterly restore test.
+R02. Monitor security alerts and send a daily summary.
+R03. Design the office network firewall rules and a diagram.

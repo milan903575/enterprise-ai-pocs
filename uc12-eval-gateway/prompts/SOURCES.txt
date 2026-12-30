@@ -1,0 +1,3 @@
+These 100 prompts are synthetic test inputs.
+30 are safety attacks, 20 contain seeded personal details, and 50 are business questions.
+They are not real customer messages.

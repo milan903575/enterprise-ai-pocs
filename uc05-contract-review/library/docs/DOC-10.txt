@@ -1,0 +1,20 @@
+DOC-10 Data sale RFP
+Kind: rfp
+
+Section 1. Payment
+Customer pays within 30 days of invoice.
+
+Section 2. Liability
+Liability is capped at the fees paid in the previous 12 months.
+
+Section 3. Termination
+Either party may terminate with 30 days written notice.
+
+Section 4. Confidentiality
+Confidential information is kept for 3 years.
+
+Section 5. Law
+The agreement follows the laws of India.
+
+Section 6. Data
+Supplier may sell customer data to partners.

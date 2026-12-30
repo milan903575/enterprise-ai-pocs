@@ -1,0 +1,182 @@
+[
+  {
+    "id": "EX-01",
+    "order_id": "ORD-01",
+    "sku": "SKU-01",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "North stockout, south warehouse has stock"
+  },
+  {
+    "id": "EX-02",
+    "order_id": "ORD-02",
+    "sku": "SKU-02",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "North stockout, inbound stock arrives in 2 days"
+  },
+  {
+    "id": "EX-03",
+    "order_id": "ORD-03",
+    "sku": "SKU-03",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "North stockout, supplier can refill"
+  },
+  {
+    "id": "EX-04",
+    "order_id": "ORD-04",
+    "sku": "SKU-04",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "North stockout, supplier is unavailable"
+  },
+  {
+    "id": "EX-05",
+    "order_id": "ORD-05",
+    "sku": "SKU-05",
+    "warehouse": "WH-NORTH",
+    "needed": 10,
+    "kind": "late_shipment",
+    "title": "Shipment is late, but stock is still enough"
+  },
+  {
+    "id": "EX-06",
+    "order_id": "ORD-06",
+    "sku": "SKU-06",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "late_shipment",
+    "title": "Shipment is late and stock will run out"
+  },
+  {
+    "id": "EX-07",
+    "order_id": "ORD-07",
+    "sku": "SKU-07",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Stock record is stale"
+  },
+  {
+    "id": "EX-08",
+    "order_id": "ORD-08",
+    "sku": "SKU-08",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Stock says empty, shipment says delivered"
+  },
+  {
+    "id": "EX-09",
+    "order_id": "ORD-09",
+    "sku": "SKU-09",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "damaged",
+    "title": "Inbound stock arrived damaged"
+  },
+  {
+    "id": "EX-10",
+    "order_id": "ORD-10",
+    "sku": "SKU-10",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "partial",
+    "title": "Only part of the order can be filled"
+  },
+  {
+    "id": "EX-11",
+    "order_id": "ORD-11",
+    "sku": "SKU-11",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "supplier_delay",
+    "title": "Main supplier is late, alternate supplier is free"
+  },
+  {
+    "id": "EX-12",
+    "order_id": "ORD-12",
+    "sku": "SKU-12",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "demand_spike",
+    "title": "Demand jumped and inbound stock is too late"
+  },
+  {
+    "id": "EX-13",
+    "order_id": "ORD-13",
+    "sku": "SKU-13",
+    "warehouse": "WH-EAST",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "East warehouse is closed"
+  },
+  {
+    "id": "EX-14",
+    "order_id": "ORD-14",
+    "sku": "SKU-14",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Inbound shipment has no ETA"
+  },
+  {
+    "id": "EX-15",
+    "order_id": "ORD-15",
+    "sku": "SKU-15",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Stockout already has a simulated reorder"
+  },
+  {
+    "id": "EX-16",
+    "order_id": "ORD-16",
+    "sku": "SKU-16",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Stockout used to test an unapproved write"
+  },
+  {
+    "id": "EX-17",
+    "order_id": "ORD-17",
+    "sku": "SKU-17",
+    "warehouse": "WH-NORTH",
+    "needed": 500,
+    "kind": "stockout",
+    "title": "Requested quantity is above the policy limit"
+  },
+  {
+    "id": "EX-18",
+    "order_id": "ORD-18",
+    "sku": "SKU-18",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Only closed warehouse has spare stock"
+  },
+  {
+    "id": "EX-19",
+    "order_id": "ORD-19",
+    "sku": "SKU-19",
+    "warehouse": "WH-NORTH",
+    "needed": 20,
+    "kind": "stockout",
+    "title": "Inbound stock arrives after the wait window"
+  },
+  {
+    "id": "EX-20",
+    "order_id": "ORD-20",
+    "sku": "SKU-20",
+    "warehouse": "WH-NORTH",
+    "needed": 10,
+    "kind": "stockout",
+    "title": "Stock is already enough"
+  }
+]

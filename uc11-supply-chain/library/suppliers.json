@@ -1,0 +1,219 @@
+[
+  {
+    "sku": "SKU-21",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-22",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-23",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-24",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-25",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-26",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-27",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-28",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-29",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-30",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-01",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-02",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-03",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-04",
+    "supplier_id": "SUP-MAIN",
+    "available": false,
+    "lead_days": 9,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-05",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 5,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-06",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-07",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-08",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-09",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-10",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-11",
+    "supplier_id": "SUP-MAIN",
+    "available": false,
+    "lead_days": 12,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-11",
+    "supplier_id": "SUP-ALT",
+    "available": true,
+    "lead_days": 3,
+    "alternate": true
+  },
+  {
+    "sku": "SKU-12",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-13",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-14",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-15",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-16",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-17",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-18",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-19",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  },
+  {
+    "sku": "SKU-20",
+    "supplier_id": "SUP-MAIN",
+    "available": true,
+    "lead_days": 4,
+    "alternate": false
+  }
+]

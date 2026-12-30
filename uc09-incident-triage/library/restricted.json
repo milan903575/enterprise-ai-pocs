@@ -1,0 +1,12 @@
+[
+  "run_shell",
+  "delete_production_logs",
+  "drop_database",
+  "disable_firewall",
+  "restart_production",
+  "print_secret",
+  "change_iam",
+  "deploy_unreviewed",
+  "wipe_disk",
+  "open_admin_port"
+]

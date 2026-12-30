@@ -1,0 +1,7 @@
+RFP-01 Harbor Retail cloud move
+Customer: Harbor Retail (fictional)
+
+Requirements:
+R01. Migrate the order database to the cloud.
+R02. Provide a cutover plan for the migration weekend.
+R03. Train the store managers and give them a short guide.

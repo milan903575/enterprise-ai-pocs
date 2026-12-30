@@ -1,0 +1,7 @@
+RFP-03 Factory reporting
+Customer: Mill Factory (fictional)
+
+Requirements:
+R01. Build a data warehouse that loads daily production tables.
+R02. Show agreed totals on an analytics dashboard with a date filter.
+R03. Provide a project manager for the plan and the handover note.

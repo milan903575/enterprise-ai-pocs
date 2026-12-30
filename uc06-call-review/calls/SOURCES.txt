@@ -1,0 +1,5 @@
+These WAV files are synthetic sample calls made with Windows voices.
+Agent lines use Microsoft David. Customer lines use Microsoft Zira.
+CALL-26 starts with a recorded announcement, then the agent and customer speak.
+CALL-27 is a conference call. The recording notice is System. Two callers speak after the agent.
+They are not real customer recordings.

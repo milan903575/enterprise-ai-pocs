@@ -1,0 +1,542 @@
+[
+  {
+    "sku": "SKU-21",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-21",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-22",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-22",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-23",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-23",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-24",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-24",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-25",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-25",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-26",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-26",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-27",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-27",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-28",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-28",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-29",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-29",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-30",
+    "warehouse": "WH-NORTH",
+    "on_hand": 40,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-30",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 25,
+    "reserved": 1,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-01",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-01",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 60,
+    "reserved": 5,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-02",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-02",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-03",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-03",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-04",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-04",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-05",
+    "warehouse": "WH-NORTH",
+    "on_hand": 50,
+    "reserved": 2,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-05",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 10,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-06",
+    "warehouse": "WH-NORTH",
+    "on_hand": 2,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-06",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-07",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-21T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-07",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-21T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-08",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-08",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-09",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-09",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-10",
+    "warehouse": "WH-NORTH",
+    "on_hand": 8,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-10",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-11",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-11",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-12",
+    "warehouse": "WH-NORTH",
+    "on_hand": 4,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-12",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-13",
+    "warehouse": "WH-EAST",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": false
+  },
+  {
+    "sku": "SKU-13",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-14",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-14",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-15",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-15",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-16",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-16",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-17",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-17",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-18",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-18",
+    "warehouse": "WH-EAST",
+    "on_hand": 80,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": false
+  },
+  {
+    "sku": "SKU-19",
+    "warehouse": "WH-NORTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-19",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 0,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-20",
+    "warehouse": "WH-NORTH",
+    "on_hand": 80,
+    "reserved": 4,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  },
+  {
+    "sku": "SKU-20",
+    "warehouse": "WH-SOUTH",
+    "on_hand": 20,
+    "reserved": 0,
+    "reorder_point": 15,
+    "updated_at": "2026-12-24T08:00:00",
+    "warehouse_open": true
+  }
+]

@@ -1,0 +1,7 @@
+RFP-02 Clinic access and desk
+Customer: North Clinic (fictional)
+
+Requirements:
+R01. Set up staff login and role access with multi-factor sign-in.
+R02. Run a weekday service desk for password resets and tickets.
+R03. Send a weekly SLA report with response time.

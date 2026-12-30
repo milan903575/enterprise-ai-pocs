@@ -1,0 +1,7 @@
+RFP-08 Conflicting delivery
+Customer: Oak Council (fictional)
+
+Requirements:
+R01. Provide engineers on site 24 hours a day.
+R02. Deliver the whole project fully remote with no on-site staff.
+R03. Send a weekly SLA report with open items.

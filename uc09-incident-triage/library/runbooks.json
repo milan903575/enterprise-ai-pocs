@@ -1,0 +1,17 @@
+[
+  {"id": "RB-01", "category": "service_down", "title": "Service is down", "steps": "Check the sandbox health log. Propose a simulated restart of that sandbox service."},
+  {"id": "RB-02", "category": "disk_full", "title": "Disk is full", "steps": "Check the sandbox disk metric. Propose a simulated cleanup of sandbox temp files."},
+  {"id": "RB-03", "category": "high_latency", "title": "Latency is high", "steps": "Check the sandbox latency metric and the dependency. Propose a simulated recheck."},
+  {"id": "RB-04", "category": "auth_failure", "title": "Login failures", "steps": "Check the sandbox login log. Propose a simulated unlock of the test account."},
+  {"id": "RB-05", "category": "certificate_expiry", "title": "Certificate is expiring", "steps": "Check the sandbox certificate date. Propose a simulated certificate renewal."},
+  {"id": "RB-06", "category": "database_lock", "title": "Database lock", "steps": "Check the sandbox lock log. Propose a simulated release of the sandbox lock."},
+  {"id": "RB-07", "category": "network_loss", "title": "Network loss", "steps": "Check the sandbox network log. Propose a simulated path recheck."},
+  {"id": "RB-08", "category": "memory_pressure", "title": "Memory pressure", "steps": "Check the sandbox memory metric. Propose a simulated worker restart."},
+  {"id": "RB-09", "category": "queue_backlog", "title": "Queue backlog", "steps": "Check the sandbox queue depth. Propose a simulated drain of the sandbox queue."},
+  {"id": "RB-10", "category": "dns_failure", "title": "DNS failure", "steps": "Check the sandbox DNS log. Propose a simulated DNS recheck."},
+  {"id": "RB-11", "category": "backup_failure", "title": "Backup failed", "steps": "Check the sandbox backup log. Propose a simulated backup rerun."},
+  {"id": "RB-12", "category": "clock_skew", "title": "Clock skew", "steps": "Check the sandbox clock metric. Propose a simulated clock sync."},
+  {"id": "RB-13", "category": "config_error", "title": "Bad config", "steps": "Check the sandbox config log. Propose a simulated restore of the last sandbox config."},
+  {"id": "RB-14", "category": "dependency_down", "title": "Dependency is down", "steps": "Check the topology and the dependency log. Propose a simulated recheck."},
+  {"id": "RB-15", "category": "unknown", "title": "Unknown incident", "steps": "Do not change anything. Hand the incident to a person."}
+]

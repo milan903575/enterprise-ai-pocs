@@ -1,0 +1,8 @@
+[
+  {"service": "checkout-api", "depends_on": ["orders-db"]},
+  {"service": "orders-db", "depends_on": []},
+  {"service": "login-api", "depends_on": ["identity-db"]},
+  {"service": "identity-db", "depends_on": []},
+  {"service": "report-worker", "depends_on": ["orders-db"]},
+  {"service": "edge-proxy", "depends_on": ["checkout-api", "login-api"]}
+]

@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+.page {
+  @apply min-h-screen bg-stone-100 text-stone-900;
+}
+
+.shell {
+  @apply mx-auto max-w-4xl px-4 py-8;
+}
+
+.header h1 {
+  @apply text-2xl font-semibold tracking-tight;
+}
+
+.header p {
+  @apply mt-1 text-sm text-stone-600;
+}
+
+.tabs {
+  @apply mt-6 flex gap-2;
+}
+
+.tab {
+  @apply rounded-full border border-stone-300 bg-white px-4 py-2 text-sm text-stone-700;
+}
+
+.tab-active {
+  @apply border-teal-800 bg-teal-800 text-white;
+}
+
+.panel {
+  @apply mt-4 rounded-2xl border border-stone-200 bg-white p-5 shadow-sm;
+}
+
+.panel h2 {
+  @apply text-lg font-semibold;
+}
+
+.hint {
+  @apply mt-1 text-sm text-stone-600;
+}
+
+.fields {
+  @apply mt-2 grid gap-x-4 sm:grid-cols-2;
+}
+
+.field {
+  @apply mt-4 block text-sm font-medium text-stone-800;
+}
+
+.section-title {
+  @apply mt-8;
+}
+
+.control {
+  @apply mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900 outline-none;
+}
+
+.control:focus {
+  @apply border-teal-700 ring-2 ring-teal-700/20;
+}
+
+.slider-row {
+  @apply flex items-baseline justify-between gap-3;
+}
+
+.slider-value {
+  @apply font-normal text-stone-500;
+}
+
+.slider {
+  @apply mt-2 h-2 w-full cursor-pointer accent-teal-800;
+}
+
+.row {
+  @apply mt-3 flex flex-wrap items-center gap-2;
+}
+
+.file-row {
+  @apply mt-2 flex items-center justify-between gap-3 rounded-lg border border-stone-200 px-3 py-2 text-sm;
+}
+
+.file-name {
+  @apply truncate text-stone-800;
+}
+
+.group-select {
+  @apply rounded-md border border-stone-300 bg-white px-2 py-1 text-sm;
+}
+
+.button {
+  @apply mt-4 rounded-lg bg-teal-800 px-4 py-2 text-sm font-medium text-white;
+}
+
+.button-inline {
+  @apply mt-0 cursor-pointer;
+}
+
+.button:disabled {
+  @apply cursor-wait bg-stone-400;
+}
+
+.hidden-input {
+  @apply hidden;
+}
+
+.link-button {
+  @apply text-sm text-stone-500 underline;
+}
+
+.error {
+  @apply mt-4 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-800;
+}
+
+.answer {
+  @apply mt-4 whitespace-pre-wrap text-sm leading-6 text-stone-900;
+}
+
+.chunk {
+  @apply mt-3 rounded-lg bg-stone-50 px-3 py-2 text-sm;
+}
+
+.chunk-meta {
+  @apply font-medium text-teal-900;
+}
+
+.choice {
+  @apply mt-2 block w-full rounded-lg border border-stone-200 bg-white px-3 py-2 text-left text-sm text-stone-800;
+}
+
+.sql {
+  @apply mt-3 overflow-x-auto rounded-lg bg-stone-900 px-3 py-2 text-xs text-stone-100;
+}
+
+.table-wrap {
+  @apply mt-3 overflow-x-auto;
+}
+
+table {
+  @apply w-full border-collapse text-left text-sm;
+}
+
+th {
+  @apply border-b border-stone-200 px-2 py-1 font-medium text-stone-500;
+}
+
+td {
+  @apply border-b border-stone-100 px-2 py-1;
+}

@@ -1,0 +1,7 @@
+RFP-05 School staff tools
+Customer: Lake School (fictional)
+
+Requirements:
+R01. Build a mobile app for staff tasks and a store release pack.
+R02. Route school forms through a document workflow for review.
+R03. Train the office team and give them a short guide.

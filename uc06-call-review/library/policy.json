@@ -1,0 +1,14 @@
+{
+  "consent": "Sample calls are synthetic. This app reviews a finished recording. It does not listen to live calls.",
+  "pii": [
+    "phone",
+    "email",
+    "account number"
+  ],
+  "dispositions": [
+    "resolved",
+    "follow_up",
+    "escalate",
+    "callback"
+  ]
+}

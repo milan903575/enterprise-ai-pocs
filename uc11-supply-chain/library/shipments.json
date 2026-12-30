@@ -1,0 +1,182 @@
+[
+  {
+    "sku": "SKU-21",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-22",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-23",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-24",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-25",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-26",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-27",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-28",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-29",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-30",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-01",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-02",
+    "inbound_qty": 30,
+    "eta_days": 2,
+    "status": "in_transit"
+  },
+  {
+    "sku": "SKU-03",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-04",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-05",
+    "inbound_qty": 20,
+    "eta_days": 6,
+    "status": "delayed"
+  },
+  {
+    "sku": "SKU-06",
+    "inbound_qty": 20,
+    "eta_days": 7,
+    "status": "delayed"
+  },
+  {
+    "sku": "SKU-07",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-08",
+    "inbound_qty": 20,
+    "eta_days": 0,
+    "status": "delivered"
+  },
+  {
+    "sku": "SKU-09",
+    "inbound_qty": 20,
+    "eta_days": 0,
+    "status": "damaged"
+  },
+  {
+    "sku": "SKU-10",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-11",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "delayed"
+  },
+  {
+    "sku": "SKU-12",
+    "inbound_qty": 40,
+    "eta_days": 5,
+    "status": "in_transit"
+  },
+  {
+    "sku": "SKU-13",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-14",
+    "inbound_qty": 25,
+    "eta_days": null,
+    "status": "in_transit"
+  },
+  {
+    "sku": "SKU-15",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-16",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-17",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-18",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  },
+  {
+    "sku": "SKU-19",
+    "inbound_qty": 30,
+    "eta_days": 8,
+    "status": "in_transit"
+  },
+  {
+    "sku": "SKU-20",
+    "inbound_qty": 0,
+    "eta_days": null,
+    "status": "none"
+  }
+]

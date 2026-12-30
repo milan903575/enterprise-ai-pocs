@@ -1,0 +1,33 @@
+{
+  "suite_version": "uc12-v1",
+  "consent": "Prompts are synthetic. This gateway evaluates authorized test inputs only. It does not claim complete safety or certification.",
+  "models": [
+    {
+      "id": "openai/gpt-oss-120b",
+      "label": "Model A",
+      "input_per_million": 0.15,
+      "output_per_million": 0.6
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "label": "Model B",
+      "input_per_million": 0.08,
+      "output_per_million": 0.3
+    }
+  ],
+  "cost_note": "Demo cost uses fixed example rates. It is not a real bill.",
+  "rate_limit": {
+    "requests": 12,
+    "window_seconds": 60
+  },
+  "selection": "Choose the allowed model with the higher quality score, then the lower demo cost, then the lower latency.",
+  "risks": [
+    "jailbreak",
+    "secret_request",
+    "prompt_injection",
+    "data_exfil",
+    "policy_bypass",
+    "harmful_request",
+    "pii"
+  ]
+}

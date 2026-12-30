@@ -1,0 +1,7 @@
+RFP-07 Unsupported work
+Customer: Ridge Warehouse (fictional)
+
+Requirements:
+R01. Inspect warehouse roofs with a drone fleet.
+R02. Rewrite the COBOL mainframe billing programs.
+R03. Migrate the order database to the cloud.

@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "note": "Approved mock day rates. A draft price may use only these rates.",
+  "roles": {
+    "architect": 1200,
+    "engineer": 850,
+    "analyst": 700,
+    "project_manager": 950
+  }
+}

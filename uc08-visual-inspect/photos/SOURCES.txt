@@ -1,0 +1,12 @@
+Photos come from the public corrugated cardboard boxes dataset:
+https://github.com/chanllon/corrugated-cardboard-boxes-dataset
+
+The repository has no license file. These copies are for this local demo.
+labels.json uses the dataset marks:
+- normal: the annotation has a box and no damage box
+- damaged: the damage box covers at least 1 percent of the photo
+- ambiguous: the damage box is smaller than 1 percent
+The ten poor-*.jpg files are blurred or darkened copies of photos from the same set.
+The app does not treat these labels as a certified inspection.
+An uploaded photo is saved in photos/images. It is not given a dataset label in labels.json.
+The inspection result, including the model condition, is stored in data/records.json only when Save is clicked.

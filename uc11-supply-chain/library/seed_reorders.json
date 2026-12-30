@@ -1,0 +1,11 @@
+[
+  {
+    "exception_id": "EX-15",
+    "sku": "SKU-15",
+    "qty": 20,
+    "supplier_id": "SUP-MAIN",
+    "request_id": "seed-EX-15",
+    "action": "simulate: reorder SKU-15",
+    "status": "simulated"
+  }
+]

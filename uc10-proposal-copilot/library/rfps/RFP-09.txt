@@ -1,0 +1,7 @@
+RFP-09 Certification request
+Customer: Pine Health (fictional)
+
+Requirements:
+R01. The supplier must hold FedRAMP High.
+R02. The supplier must hold SOC 2 Type II.
+R03. Monitor security alerts for the hosted servers.

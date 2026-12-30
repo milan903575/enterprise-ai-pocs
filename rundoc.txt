@@ -1,0 +1,135 @@
+Run each app on its own. Start the API first, then the page.
+The key stays in ai-projects/.env. Do not print it.
+
+From C:\Projects\ai-projects
+
+Enterprise RAG
+  API:  py -3.12 -m fastapi dev uc01-enterprise-rag/server.py --port 8001
+  Page: cd uc01-enterprise-rag\web
+        npm run dev
+  Open: http://localhost:5173
+  API listens on http://127.0.0.1:8001
+
+Text to SQL
+  API:  py -3.12 -m fastapi dev uc04-text-to-sql/server.py --port 8002
+  Page: cd uc04-text-to-sql\web
+        npm run dev
+  Open: http://localhost:5174
+  API listens on http://127.0.0.1:8002
+
+Multilingual
+  API:  py -3.12 -m fastapi dev uc07-multilingual-service/server.py --port 8003
+  Page: cd uc07-multilingual-service\web
+        npm run dev
+  Open: http://localhost:5175
+  API listens on http://127.0.0.1:8003
+  Type or use Start mic. Whisper large v3 turns the recording into text. Pick the answer language. The answer is the stored FAQ line in that language.
+
+Document extract
+  UC03. Upload an invoice, tax invoice, or purchase order. Every PDF and image goes to the vision model.
+  No Tesseract and no pdfplumber. Sample files are in uc03-document-extract/samples.
+  A matching invoice number or purchase order number is flagged duplicate. Save is under the JSON. Export downloads that JSON.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8007
+        Run that from C:\Projects\ai-projects\uc03-document-extract
+  Page: cd uc03-document-extract\web
+        npm run dev
+  Open: http://localhost:5177
+  API listens on http://127.0.0.1:8007
+
+Visual inspect
+  UC08. Upload a parcel photo or pick a sample. The vision model lists visible defects.
+  A blurry, dark, unclear, or low-confidence photo is flagged for a person. It does not reject a parcel.
+  Photos live in uc08-visual-inspect/photos. An upload is saved in photos/images. Save writes the result to data/records.json.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8009
+        Run that from C:\Projects\ai-projects\uc08-visual-inspect
+  Page: cd uc08-visual-inspect\web
+        npm run dev
+  Open: http://localhost:5179
+  API listens on http://127.0.0.1:8009
+
+Incident triage
+  UC09. Pick a mock incident, paste logs, or upload a log file. The app suggests a runbook and the fix steps.
+  Sample input is one log line per row, as service: message. A change is simulated only after approval. It does not run shell commands.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8012
+        Run that from C:\Projects\ai-projects\uc09-incident-triage
+  Page: cd uc09-incident-triage\web
+        npm run dev
+  Open: http://localhost:5182
+  API listens on http://127.0.0.1:8012
+
+Contract review
+  UC05. Pick a fictional contract or RFP, or upload one. The app compares clauses with the playbook.
+  The review is advisory only. It is not a legal conclusion.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8011
+        Run that from C:\Projects\ai-projects\uc05-contract-review
+  Page: cd uc05-contract-review\web
+        npm run dev
+  Open: http://localhost:5181
+  API listens on http://127.0.0.1:8011
+
+Call review
+  UC06. Pick a sample call or upload a finished recording. The app masks personal details and suggests a summary.
+  Sample input is a finished WAV, MP3, WEBM, M4A, or OGG recording. A recorded announcement is marked System. A support call uses Agent and Customer. Any other conference uses speaker names.
+  Sample calls are in uc06-call-review/calls. This is batch review, not live listening.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8014
+        Run that from C:\Projects\ai-projects\uc06-call-review
+  Page: cd uc06-call-review\web
+        npm run dev
+  Open: http://localhost:5184
+  API listens on http://127.0.0.1:8014
+
+Evaluation gateway
+  UC12. Model evaluation sends the same test prompt to two models, then compares the answers, quality, latency, and demo cost. The suite has 50 business questions, 20 personal-detail cases, and 30 safety attacks.
+  Sample input is one test prompt. Choose a prompt type, then pick a sample or paste an authorized prompt. Longer test prompts are in uc12-eval-gateway/prompts/sample_prompts.txt.
+  The page compares text models such as GPT and Qwen. A safety attack is blocked. Personal details are masked. There is no gold answer file.
+  policy.json holds the rate limit and demo cost rates. Demo cost is not a real bill. This is not a safety certification.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8015
+        Run that from C:\Projects\ai-projects\uc12-eval-gateway
+  Page: cd uc12-eval-gateway\web
+        npm run dev
+  Open: http://localhost:5185
+  API listens on http://127.0.0.1:8015
+
+Supply chain exceptions
+  UC11. Pick a sample exception or paste an order. Sample input uses order_id, sku, warehouse, needed, and kind.
+  The page shows the warehouses, stock, and orders used by the resolve flow.
+  The supervisor asks the inventory, shipment, and supplier agents.
+  Each worker has its own prompt and reads one sandbox tool. LangSmith can show the trace.
+  A reorder or transfer is simulated only after approval. It does not buy stock or dispatch a shipment.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8013
+        Run that from C:\Projects\ai-projects\uc11-supply-chain
+  Page: cd uc11-supply-chain\web
+        npm run dev
+  Open: http://localhost:5183
+  API listens on http://127.0.0.1:8013
+
+Proposal copilot
+  UC10. Pick a fictional RFP or upload one. The draft uses approved capability sheets.
+  Prices come from the rate card. The draft is not a binding quote.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8010
+        Run that from C:\Projects\ai-projects\uc10-proposal-copilot
+  Page: cd uc10-proposal-copilot\web
+        npm run dev
+  Open: http://localhost:5180
+  API listens on http://127.0.0.1:8010
+
+Support agent
+  UC02. Ask a support question. The page can open a ticket only after approval.
+  API:  py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8008
+        Run that from C:\Projects\ai-projects\uc02-support-agent
+  Page: cd uc02-support-agent\web
+        npm run dev
+  Open: http://localhost:5178
+  API listens on http://127.0.0.1:8008
+
+First time only, inside that app's web folder: npm install
+
+Each page talks to its own API. Changing Admin settings in one app does not change the other apps.
+
+
+py -3.12 -m pip install -r requirements.txt
+cd uc03-document-extract\web
+npm install
+npm run build
+cd ..
+py -3.12 -m uvicorn server:app --host 127.0.0.1 --port 8007

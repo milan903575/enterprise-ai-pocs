@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "One parcel is visible.",
+    "The corners are not crushed.",
+    "There is no puncture or hole.",
+    "The flaps are closed.",
+    "A printed code is readable when the photo is clear."
+  ],
+  "defects": ["crush", "puncture", "tear", "open flap", "wet"],
+  "review_below": 0.6
+}

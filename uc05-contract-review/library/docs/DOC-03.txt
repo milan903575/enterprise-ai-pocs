@@ -1,0 +1,23 @@
+DOC-03 Factory reporting RFP
+Kind: rfp
+
+Section 1. Data
+Customer data remains customer property and is not sold.
+
+Section 2. SLA
+Service availability target is 99.5 percent, reported weekly.
+
+Section 3. Payment
+Customer pays within 30 days of invoice.
+
+Section 4. Liability
+Liability is capped at the fees paid in the previous 12 months.
+
+Section 5. Termination
+Either party may terminate with 30 days written notice.
+
+Section 6. Confidentiality
+Confidential information is kept for 3 years.
+
+Section 7. Law
+The agreement follows the laws of India.

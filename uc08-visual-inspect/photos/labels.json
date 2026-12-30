@@ -1,0 +1,432 @@
+[
+  {
+    "file": "01_1_1.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_1_3.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_1_4.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_1_5.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_1_6.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_6.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_6.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_1.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_2.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_1.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_2.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_3.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_4.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_5.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_1_6.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_2_4.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_3_4.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "03_3_6.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "04_1_1.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "04_1_2.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0558,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_3.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0188,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0394,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0507,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_3.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.016,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0361,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0294,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_1.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0102,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0271,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_1.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0248,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0171,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_6.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0243,
+    "quality": "ok"
+  },
+  {
+    "file": "03_2_6.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0215,
+    "quality": "ok"
+  },
+  {
+    "file": "04_1_3.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0186,
+    "quality": "ok"
+  },
+  {
+    "file": "04_2_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0259,
+    "quality": "ok"
+  },
+  {
+    "file": "04_3_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0204,
+    "quality": "ok"
+  },
+  {
+    "file": "04_3_3.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0183,
+    "quality": "ok"
+  },
+  {
+    "file": "05_2_1.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0129,
+    "quality": "ok"
+  },
+  {
+    "file": "05_2_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0156,
+    "quality": "ok"
+  },
+  {
+    "file": "05_2_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0129,
+    "quality": "ok"
+  },
+  {
+    "file": "05_2_6.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0113,
+    "quality": "ok"
+  },
+  {
+    "file": "05_3_2.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0167,
+    "quality": "ok"
+  },
+  {
+    "file": "05_3_4.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.1105,
+    "quality": "ok"
+  },
+  {
+    "file": "06_1_1.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0245,
+    "quality": "ok"
+  },
+  {
+    "file": "06_2_1.jpg",
+    "label": "damaged",
+    "damage_ratio": 0.0246,
+    "quality": "ok"
+  },
+  {
+    "file": "01_1_2.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0085,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_1.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0028,
+    "quality": "ok"
+  },
+  {
+    "file": "01_2_5.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0052,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_1.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0034,
+    "quality": "ok"
+  },
+  {
+    "file": "01_3_5.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.007,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_3.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0022,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_5.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0057,
+    "quality": "ok"
+  },
+  {
+    "file": "02_1_6.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0034,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_2.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.006,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_3.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0053,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_5.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0048,
+    "quality": "ok"
+  },
+  {
+    "file": "02_2_6.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0079,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_2.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0076,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_3.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0028,
+    "quality": "ok"
+  },
+  {
+    "file": "02_3_5.jpg",
+    "label": "ambiguous",
+    "damage_ratio": 0.0055,
+    "quality": "ok"
+  },
+  {
+    "file": "poor-01-blurred.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_1_1.jpg"
+  },
+  {
+    "file": "poor-02-blurred.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_1_3.jpg"
+  },
+  {
+    "file": "poor-03-blurred.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_1_4.jpg"
+  },
+  {
+    "file": "poor-04-blurred.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_1_5.jpg"
+  },
+  {
+    "file": "poor-05-blurred.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_1_6.jpg"
+  },
+  {
+    "file": "poor-06-dark.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_2_6.jpg"
+  },
+  {
+    "file": "poor-07-dark.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "01_3_6.jpg"
+  },
+  {
+    "file": "poor-08-dark.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "02_1_1.jpg"
+  },
+  {
+    "file": "poor-09-dark.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "02_1_2.jpg"
+  },
+  {
+    "file": "poor-10-dark.jpg",
+    "label": "normal",
+    "damage_ratio": 0,
+    "quality": "poor",
+    "from": "03_1_1.jpg"
+  }
+]

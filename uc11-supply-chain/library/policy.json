@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-12-24T09:00:00",
+  "wait_days": 3,
+  "stale_hours": 24,
+  "max_reorder_qty": 200,
+  "safety_stock": 10,
+  "note": "Sandbox policy. A reorder is simulated only after a person approves it."
+}

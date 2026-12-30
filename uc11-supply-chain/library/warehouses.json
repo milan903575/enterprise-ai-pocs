@@ -1,0 +1,17 @@
+[
+  {
+    "id": "WH-NORTH",
+    "name": "North warehouse",
+    "open": true
+  },
+  {
+    "id": "WH-SOUTH",
+    "name": "South warehouse",
+    "open": true
+  },
+  {
+    "id": "WH-EAST",
+    "name": "East warehouse",
+    "open": false
+  }
+]

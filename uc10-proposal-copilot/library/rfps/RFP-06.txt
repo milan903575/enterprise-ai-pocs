@@ -1,0 +1,7 @@
+RFP-06 Logistics connection
+Customer: Port Logistics (fictional)
+
+Requirements:
+R01. Connect the warehouse system and the billing system through an API.
+R02. Run container workloads on a managed Kubernetes cluster.
+R03. Send a weekly SLA report with ticket counts.

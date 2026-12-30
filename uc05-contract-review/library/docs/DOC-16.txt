@@ -1,0 +1,14 @@
+DOC-16 Missing payment contract
+Kind: contract
+
+Section 1. Liability
+Liability is capped at the fees paid in the previous 12 months.
+
+Section 2. Termination
+Either party may terminate with 30 days written notice.
+
+Section 3. Confidentiality
+Confidential information is kept for 3 years.
+
+Section 4. Law
+The agreement follows the laws of India.

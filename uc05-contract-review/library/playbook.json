@@ -1,0 +1,15 @@
+{
+  "required": ["payment", "liability", "termination", "confidentiality", "law"],
+  "clauses": [
+    {"id": "PB-01", "type": "payment", "rule": "Customer pays within 30 days of invoice. Full payment is not due before delivery.", "keywords": ["payment", "invoice", "days", "pay"]},
+    {"id": "PB-02", "type": "liability", "rule": "Liability is capped at the fees paid in the previous 12 months.", "keywords": ["liability", "capped", "fees", "unlimited"]},
+    {"id": "PB-03", "type": "termination", "rule": "Either party may terminate with 30 days written notice.", "keywords": ["terminate", "termination", "notice"]},
+    {"id": "PB-04", "type": "confidentiality", "rule": "Confidential information is kept for 3 years.", "keywords": ["confidential", "confidentiality", "years"]},
+    {"id": "PB-05", "type": "data", "rule": "Customer data remains customer property and is not sold.", "keywords": ["data", "property", "sold", "sell"]},
+    {"id": "PB-06", "type": "sla", "rule": "Service availability target is 99.5 percent, reported weekly.", "keywords": ["availability", "sla", "weekly", "percent"]},
+    {"id": "PB-07", "type": "law", "rule": "The agreement follows the laws of India.", "keywords": ["laws", "india", "courts"]},
+    {"id": "PB-08", "type": "insurance", "rule": "Supplier keeps professional indemnity insurance during the work.", "keywords": ["insurance", "indemnity", "professional"]},
+    {"id": "PB-09", "type": "indemnity", "rule": "Supplier indemnifies the customer for third-party IP claims about the delivered work.", "keywords": ["indemnify", "indemnifies", "claims", "ip"]},
+    {"id": "PB-10", "type": "audit", "rule": "Customer may audit once a year with 14 days notice.", "keywords": ["audit", "year", "notice"]}
+  ]
+}
