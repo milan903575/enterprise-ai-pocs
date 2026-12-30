@@ -18,3 +18,5 @@ npm run dev
 ```
 
 Open http://localhost:5175
+
+![Multilingual result](screenshot.png)

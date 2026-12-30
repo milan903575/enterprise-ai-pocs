@@ -20,3 +20,5 @@ npm run dev
 ```
 
 Open http://localhost:5174
+
+![Text to SQL result](screenshot.png)

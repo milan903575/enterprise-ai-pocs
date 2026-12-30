@@ -51,3 +51,55 @@ npm run dev
 Open http://localhost:5177
 
 The other apps use the same pattern. Ports and start commands are in `rundoc.txt` and in each app README.
+
+## Screenshots
+
+Each screenshot shows the page after a sample run, with the result visible.
+
+### Enterprise RAG
+
+![Enterprise RAG result](screenshots/uc01-enterprise-rag.png)
+
+### Support agent
+
+![Support agent result](screenshots/uc02-support-agent.png)
+
+### Document extract
+
+![Document extract result](screenshots/uc03-document-extract.png)
+
+### Text to SQL
+
+![Text to SQL result](screenshots/uc04-text-to-sql.png)
+
+### Contract review
+
+![Contract review result](screenshots/uc05-contract-review.png)
+
+### Call review
+
+![Call review result](screenshots/uc06-call-review.png)
+
+### Multilingual
+
+![Multilingual result](screenshots/uc07-multilingual-service.png)
+
+### Visual inspect
+
+![Visual inspect result](screenshots/uc08-visual-inspect.png)
+
+### Incident triage
+
+![Incident triage result](screenshots/uc09-incident-triage.png)
+
+### Proposal copilot
+
+![Proposal copilot result](screenshots/uc10-proposal-copilot.png)
+
+### Supply chain
+
+![Supply chain result](screenshots/uc11-supply-chain.png)
+
+### Evaluation gateway
+
+![Evaluation gateway result](screenshots/uc12-eval-gateway.png)

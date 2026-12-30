@@ -20,3 +20,5 @@ npm run dev
 ```
 
 Open http://localhost:5179
+
+![Visual inspect result](screenshot.png)

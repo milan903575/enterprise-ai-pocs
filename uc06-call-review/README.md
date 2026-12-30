@@ -20,3 +20,5 @@ npm run dev
 ```
 
 Open http://localhost:5184
+
+![Call review result](screenshot.png)

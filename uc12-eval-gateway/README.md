@@ -20,3 +20,5 @@ npm run dev
 ```
 
 Open http://localhost:5185
+
+![Evaluation gateway result](screenshot.png)

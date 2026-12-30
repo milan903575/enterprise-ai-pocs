@@ -18,3 +18,5 @@ npm run dev
 ```
 
 Open http://localhost:5180
+
+![Proposal copilot result](screenshot.png)

@@ -18,3 +18,5 @@ npm run dev
 ```
 
 Open http://localhost:5178
+
+![Support agent result](screenshot.png)
